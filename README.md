@@ -5,19 +5,21 @@
 The weekly governance rhythm of a lean, data-driven PMO, as an interactive prototype: intake, stage gates with decision rights, a steering forum that tracks decisions to closure, dependencies and releases with customer impact, stakeholder commitments, and a leadership update drafted from the live state, with an AI agent layer where agents propose and a person approves.
 
 **Live demo:** https://ferdinandozcc.github.io/product-ops-cockpit/
-**Companion repo:** [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation), the data engine underneath (portfolio data model, metrics framework, Monte Carlo forecasts, capacity by work stream, AI impact measurement).
+**Companion repo:** [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) ([live](https://ferdinandozcc.github.io/pmo-data-foundation/)), the PMO system underneath: data model and metrics, forecasts, capacity by team, skill and work stream, decision rights for a matrix, planning scenarios, early warning, release plan, AI impact and a 120-day plan.
 
 *Fictional core-insurance software vendor, sample data only.*
 
 ## Why two repos
 
-A PMO needs two things that are often mixed up:
+One PMO, two halves that link to each other:
 
 | | pmo-data-foundation | Product Ops Cockpit |
 |---|---|---|
-| Question it answers | What do the numbers say? | What do we decide this week, and who closes it? |
-| Content | Data model, metrics, forecasts, capacity, AI impact | Intake, gates, decision rights, forum, dependencies, stakeholders, operating rhythm, leadership update |
-| Rhythm | Rebuilt on every change by CI | Run every week by the PMO and the forum |
+| Question it answers | What do the numbers say, who decides what, and what's the plan? | What happens in the forum this week, and who is kept informed? |
+| Content | Data model, metrics, forecasts, capacity by team, skill and work stream, decision rights, OKR planning and trade-off scenarios, early warning and RAID drafts, release plan, AI impact, first 120 days | A week simulated (calm, crisis, release, planning), intake, gates, the steering forum with time to decision, commitments register and stakeholder pulse, meeting budget, leadership update, agent approval log |
+| Rhythm | Rebuilt on every change by CI; feeds the forums | Run every week by the PMO and the forum |
+
+The foundation decides what goes into the forum; the cockpit shows the forum keeping its promises.
 
 ## What it does
 
