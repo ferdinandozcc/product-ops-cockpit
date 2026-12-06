@@ -849,8 +849,21 @@
   function cap(s){ return s.charAt(0).toUpperCase()+s.slice(1); }
   function hexA(v,a){ var map={"var(--good)":"39,224,162","var(--warn)":"255,181,71","var(--bad)":"255,93,121","var(--acc)":"91,140,255"}; return "rgba("+(map[v]||"91,140,255")+","+a+")"; }
 
+  // ---------- deep links: #stakeholders, #crisis/stakeholders, #release/dependencies ----------
+  var ALIAS={overview:"overview",intake:"intake",gates:"gates","stage-gates":"gates",forum:"forum","steering-forum":"forum",dependencies:"deps",deps:"deps",releases:"deps",stakeholders:"stake",stake:"stake",rhythm:"rhythm","operating-rhythm":"rhythm",update:"update","leadership-update":"update",agents:"agents",hood:"hood","under-the-hood":"hood"};
+  var SLUG={};Object.keys(ALIAS).forEach(function(k){ if(!SLUG[ALIAS[k]]) SLUG[ALIAS[k]]=k; });
+  SLUG.deps="dependencies"; SLUG.stake="stakeholders"; SLUG.gates="stage-gates"; SLUG.forum="steering-forum"; SLUG.update="leadership-update"; SLUG.hood="under-the-hood"; SLUG.rhythm="operating-rhythm";
+  function readHash(){
+    var parts=decodeURIComponent((location.hash||"").replace(/^#/,"")).toLowerCase().split("/").filter(Boolean);
+    parts.forEach(function(x){ if(SCEN[x]){ cur=x; S=clone(SCEN[cur]); } else if(ALIAS[x]){ tab=ALIAS[x]; } });
+  }
+  function writeHash(){ try{ history.replaceState(null,"","#"+(cur!=="calm"?cur+"/":"")+SLUG[tab]); }catch(e){} }
+  readHash();
   document.getElementById("simBtn").addEventListener("click",simulate);
   buildTabs(); buildScen(); genFindings(); render();
+  document.getElementById("tabs").addEventListener("click",function(){ setTimeout(writeHash,0); });
+  document.getElementById("scen").addEventListener("click",function(){ setTimeout(writeHash,0); });
+  window.addEventListener("hashchange",function(){ readHash(); FND=[]; LOG=[]; genFindings(); buildTabs(); buildScen(); render(); });
 })();
 </script>
 </body>
