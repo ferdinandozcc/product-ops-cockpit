@@ -9,6 +9,17 @@ The weekly governance rhythm of a lean, data-driven PMO, as an interactive proto
 
 *Fictional core-insurance software vendor, sample data only.*
 
+[![End-to-end tests](https://github.com/ferdinandozcc/product-ops-cockpit/actions/workflows/e2e.yml/badge.svg)](https://github.com/ferdinandozcc/product-ops-cockpit/actions/workflows/e2e.yml)
+
+## If you have 5 minutes
+
+| Look at | Why it matters |
+|---|---|
+| [Crisis week, Stakeholders tab](https://ferdinandozcc.github.io/product-ops-cockpit/#crisis/stakeholders) | A dependency slips; the cockpit shows which customer commitments are now at risk and whether each stakeholder was told before they found out. |
+| [Steering forum](https://ferdinandozcc.github.io/product-ops-cockpit/#crisis/steering-forum) | Every decision ends in an action with an owner and a date; time to decision is measured, so the forum can't quietly stall. |
+| [Agents](https://ferdinandozcc.github.io/product-ops-cockpit/#crisis/agents) | Agents propose, a person approves, and every approval is logged. The same rule as the [grounded steering pack](https://github.com/ferdinandozcc/pmo-data-foundation#if-you-have-5-minutes). |
+| [`tests/test_e2e.py`](tests/test_e2e.py) | 45 browser tests in CI: every tab in every scenario renders with zero console errors, deep links, the weekly simulation, and phone width. |
+
 ## Why two repos
 
 One PMO, two halves that link to each other:
