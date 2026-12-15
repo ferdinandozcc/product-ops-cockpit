@@ -6,7 +6,7 @@ The weekly governance rhythm of a PMO, as an interactive prototype: intake, stag
 
 [![End-to-end tests](https://github.com/ferdinandozcc/product-ops-cockpit/actions/workflows/e2e.yml/badge.svg)](https://github.com/ferdinandozcc/product-ops-cockpit/actions/workflows/e2e.yml)
 
-![The crisis week, Stakeholders tab: commitments at risk and who has been told](hero.png)
+<a href="https://ferdinandozcc.github.io/product-ops-cockpit/"><img src="docs/header.gif" alt="A short tour of the cockpit: the week's status, a crisis week, who has to be told and the leadership update" width="100%"></a>
 
 ## If you have five minutes
 
