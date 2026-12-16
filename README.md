@@ -21,6 +21,17 @@ The weekly governance rhythm of a PMO, as an interactive prototype: intake, stag
 
 [pmo-data-foundation](https://github.com/ferdinandozcc/pmo-data-foundation) computes the numbers: forecasts, capacity, DORA, and a steering pack checked against the data. This cockpit shows what the forum does with them each week. The foundation answers *what do the numbers say*; the cockpit answers *what do we decide this week, and who needs to know*.
 
+## Lean by design
+
+A PMO earns its place by giving people time back, so the cockpit is built around a few limits on itself.
+
+- **A meeting budget.** The Operating rhythm tab counts the time the PMO adds against the status meetings it retires. A new view goes live only when an old report goes away.
+- **Who decides, written down.** Stage gates say what must be true to move a stage and who decides, so decisions don't climb to the forum by default.
+- **Open to the people affected.** The commitments register shows what was promised, to whom, and whether they've been told this week.
+- **A prototype on purpose.** It exists to be tried by the people who'd use it and kept only where it helps. It doesn't read the foundation's facts yet.
+
+The idea of a lean centre that serves the teams, and of changes that are safe to try, echoes Joost Minnaar and Pim de Morree's *Corporate Rebels* (2019).
+
 ## What it covers
 
 | Tab | Shows |
