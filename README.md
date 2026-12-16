@@ -25,7 +25,7 @@ The weekly governance rhythm of a PMO, as an interactive prototype: intake, stag
 
 A PMO earns its place by giving people time back, so the cockpit is built around a few limits on itself.
 
-- **A meeting budget.** The Operating rhythm tab counts the time the PMO adds against the status meetings it retires. A new view goes live only when an old report goes away.
+- **A meeting budget.** The Operating rhythm tab counts the time the PMO adds against the status meetings it retires, so the PMO has to give back more time than it takes.
 - **Who decides, written down.** Stage gates say what must be true to move a stage and who decides, so decisions don't climb to the forum by default.
 - **Open to the people affected.** The commitments register shows what was promised, to whom, and whether they've been told this week.
 - **A prototype on purpose.** It exists to be tried by the people who'd use it and kept only where it helps. It doesn't read the foundation's facts yet.
