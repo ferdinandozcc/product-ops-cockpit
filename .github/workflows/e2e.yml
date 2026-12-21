@@ -18,3 +18,5 @@ jobs:
       - run: pip install -r requirements-dev.txt && python -m playwright install --with-deps chromium
       - name: 10 tabs x 4 scenarios, deep links, simulation, phone width, zero console errors
         run: python -m pytest -q tests
+      - name: README images match the code
+        run: pip install -r tools/requirements-art.txt && python tools/readme_art.py --check
